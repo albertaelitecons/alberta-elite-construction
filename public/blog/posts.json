@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "id": 1087013069,
+      "slug": "warning-signs-bathroom-needs-remodeling",
+      "title": "5 Warning Signs Your Calgary Bathroom Needs Remodeling",
+      "excerpt": "Practical, Calgary-focused guidance to spot safety, moisture, and structural warning signs that mean your bathroom needs remodeling, plus local cost factors and inspection steps.",
+      "url": "https://albertaec.ca/blog/warning-signs-bathroom-needs-remodeling/",
+      "publishedAt": "2026-12-28T14:01:04.446Z",
+      "image": "/blog-images/uploads/1-bathroom.jpg"
+    },
+    {
       "id": 376374027,
       "slug": "how-to-budget-for-kitchen-renovation-calgary",
       "title": "How to Budget for a Calgary Kitchen Renovation",
@@ -88,15 +97,6 @@
       "url": "https://albertaec.ca/blog/basement-development-calgary/",
       "publishedAt": "2027-01-04T17:33:00.000Z",
       "image": "/blog-images/uploads/1-basement.jpg"
-    },
-    {
-      "id": 1087013069,
-      "slug": "warning-signs-bathroom-needs-remodeling",
-      "title": "5 Warning Signs Your Calgary Bathroom Needs Remodeling",
-      "excerpt": "Spotting the early warning signs of a failing bathroom helps you avoid bigger damage and higher repair costs. This guide gives Calgary homeowners quick checks, urgency levels, cost drivers, and clear next steps.",
-      "url": "https://albertaec.ca/blog/warning-signs-bathroom-needs-remodeling/",
-      "publishedAt": "2026-12-28T13:48:00.000Z",
-      "image": "/blog-images/uploads/1-bathroom.jpg"
     }
   ],
   "ownedListing": true
